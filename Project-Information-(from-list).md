@@ -20,29 +20,29 @@ The scope of the research project is flexible and will be determined with the se
 
 ### 6.1 Literature Review
 
-Conduct a comprehensive review of existing literature on generative AI, its applications in academia, and current plagiarism detection methodologies.
-Summarize key findings and identify gaps in the current research.
+* Conduct a comprehensive review of existing literature on generative AI, its applications in academia, and current plagiarism detection methodologies.
+* Summarize key findings and identify gaps in the current research.
 
 ### 6.2 Evaluation of Generative AI Tools
 
-Identify and select a sample of widely-used generative AI tools (e.g., ChatGPT, DALL-E, etc.).
-Assess these tools’ ability to produce academic content across various subjects and difficulty levels.
-Document the uniqueness and coherence of the AI-generated content.
+* Identify and select a sample of widely-used generative AI tools (e.g., ChatGPT, DALL-E, etc.).
+* Assess these tools’ ability to produce academic content across various subjects and difficulty levels.
+* Document the uniqueness and coherence of the AI-generated content.
 
 ### 6.3 Analysis of Plagiarism Detection Systems
 
-Review and evaluate popular plagiarism detection systems (e.g., Turnitin, Grammarly, Copyscape) for their effectiveness in detecting AI-generated content.
-Conduct tests by submitting AI-generated content to these systems and analyze the detection rates and accuracy.
+* Review and evaluate popular plagiarism detection systems (e.g., Turnitin, Grammarly, Copyscape) for their effectiveness in detecting AI-generated content.
+* Conduct tests by submitting AI-generated content to these systems and analyze the detection rates and accuracy.
 
 ### 6.4 Expert Consultation (optional)
 
-Interview educators, and AI experts to gather insights on the challenges and potential solutions for AI-induced plagiarism.
-Compile best practices and recommendations based on expert opinions.
+* Interview educators, and AI experts to gather insights on the challenges and potential solutions for AI-induced plagiarism.
+* Compile best practices and recommendations based on expert opinions.
 
 ### 6.5 Data Analysis and Reporting
 
-Analyze the collected data to identify trends, strengths, and weaknesses of current systems.
-Prepare a detailed report with findings, recommendations, and potential strategies for improving plagiarism detection and prevention using generative AI.
+* Analyze the collected data to identify trends, strengths, and weaknesses of current systems.
+* Prepare a detailed report with findings, recommendations, and potential strategies for improving plagiarism detection and prevention using generative AI.
 
 ## Skill Requirement
 
@@ -50,20 +50,20 @@ Given that the research team comprises final-year and/or post-graduate IT studen
 
 ### 6.1 Analytical Skills
 
-Ability to critically evaluate the capabilities and limitations of generative AI tools.
-Skill in analyzing the performance and effectiveness of plagiarism detection systems.
+* Ability to critically evaluate the capabilities and limitations of generative AI tools.
+* Skill in analyzing the performance and effectiveness of plagiarism detection systems.
 
 ### 6.2 Research Skills
 
-Proficiency in conducting comprehensive literature reviews and synthesizing findings.
-Competence in designing and administering surveys or interviews to gather qualitative data.
+* Proficiency in conducting comprehensive literature reviews and synthesizing findings.
+* Competence in designing and administering surveys or interviews to gather qualitative data.
 
 ### 6.3 Technical Understanding
 
-Basic understanding of how generative AI tools function and their application areas.
-Familiarity with existing plagiarism detection systems and their operational mechanisms.
+* Basic understanding of how generative AI tools function and their application areas.
+* Familiarity with existing plagiarism detection systems and their operational mechanisms.
 
 ### 6.4 Communication Skills
 
-Strong written and oral communication abilities.
-Capability to collaborate effectively within a team and with external experts.
+* Strong written and oral communication abilities.
+* Capability to collaborate effectively within a team and with external experts.
