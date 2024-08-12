@@ -63,8 +63,11 @@ Given that the research team comprises final-year and/or post-graduate IT studen
 ## Out of Scope:
 
 7.1 Development of New Plagiarism Detection Tools
-7.2 Deep Technical Analysis of AI Algorithms
-7.3 Large-Scale Experimental Studies
-7.4 Broad Market Analysis
-7.5 Legal and Ethical issues
 
+7.2 Deep Technical Analysis of AI Algorithms
+
+7.3 Large-Scale Experimental Studies
+
+7.4 Broad Market Analysis
+
+7.5 Legal and Ethical issues
