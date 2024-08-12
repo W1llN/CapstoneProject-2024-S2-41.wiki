@@ -36,6 +36,18 @@ The scope of the research project is flexible and will be determined with the se
 * Analyze the collected data to identify trends, strengths, and weaknesses of current systems.
 * Prepare a detailed report with findings, recommendations, and potential strategies for improving plagiarism detection and prevention using generative AI.
 
+### Out of Scope:
+
+* Development of New Plagiarism Detection Tools
+
+* Deep Technical Analysis of AI Algorithms
+
+* Large-Scale Experimental Studies
+
+* Broad Market Analysis
+
+* Legal and Ethical issues
+
 ## Skill Requirement
 
 Given that the research team comprises final-year and/or post-graduate IT students with varying skill levels, including non-programmers, the project has been designed to utilize a broad range of skills without necessitating programming or coding. The required skills include:
@@ -59,15 +71,3 @@ Given that the research team comprises final-year and/or post-graduate IT studen
 
 * Strong written and oral communication abilities.
 * Capability to collaborate effectively within a team and with external experts.
-
-## Out of Scope:
-
-7.1 Development of New Plagiarism Detection Tools
-
-7.2 Deep Technical Analysis of AI Algorithms
-
-7.3 Large-Scale Experimental Studies
-
-7.4 Broad Market Analysis
-
-7.5 Legal and Ethical issues
