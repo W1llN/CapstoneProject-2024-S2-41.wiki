@@ -6,14 +6,6 @@
 
 Plagiarism remains a significant issue in academic and professional environments. Generative AI, particularly models like OpenAI's ChatGPT, offers new possibilities in addressing plagiarism. These AI systems can generate human-like text, which raises concerns about their potential misuse in academic dishonesty. However, the same technology can be leveraged to enhance plagiarism detection by understanding the context and intricacies of human language. This research project aims to explore the dual role of generative AI in both the facilitation and prevention of plagiarism, focusing on developing advanced detection mechanisms that can identify nuanced forms of plagiarism and propose effective interventions to prevent it.
 
-## Out of Scope:
-
-7.1 Development of New Plagiarism Detection Tools
-7.2 Deep Technical Analysis of AI Algorithms
-7.3 Large-Scale Experimental Studies
-7.4 Broad Market Analysis
-7.5 Legal and Ethical issues
-
 ## Scope
 
 The scope of the research project is flexible and will be determined with the selected team. It is envisaged the following will be addressed:
@@ -67,3 +59,16 @@ Given that the research team comprises final-year and/or post-graduate IT studen
 
 * Strong written and oral communication abilities.
 * Capability to collaborate effectively within a team and with external experts.
+
+## Out of Scope:
+
+7.1 Development of New Plagiarism Detection Tools
+
+7.2 Deep Technical Analysis of AI Algorithms
+
+7.3 Large-Scale Experimental Studies
+
+7.4 Broad Market Analysis
+
+7.5 Legal and Ethical issues
+
