@@ -15,7 +15,6 @@ Action Items
 1. Conduct introductory reading and research into the field.
 2. Start planning the project proposal.
 
-***
 # Meeting Minutes 30-08-2024
 
 Key points:
