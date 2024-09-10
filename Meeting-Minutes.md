@@ -16,4 +16,14 @@ Action Items
 2. Start planning the project proposal.
 
 ***
+# Meeting Minutes 30-08-2024
+
+Key points:
+
+1. Tony will be away from 8-22nd September, we should plan accordingly.
+2. Tony would like a summary of key takeaways from the project proposal.
+
+Action items:
+1. We should plan to have a draft poster/ report/ presentation by week 10 such that Tony and Fatema can review and provide feedback.
+2. We need to select 4-6 papers that are of high quality to limit our scope since the landscape of papers available is very vast.
 
