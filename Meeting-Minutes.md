@@ -26,3 +26,13 @@ Action items:
 1. We should plan to have a draft poster/ report/ presentation by week 10 such that Tony and Fatema can review and provide feedback.
 2. We need to select 4-6 papers that are of high quality to limit our scope since the landscape of papers available is very vast.
 
+# Meeting Minutes 04-10-2024
+
+Discussion of email questions
+- how does ai make plagiarism worse?
+- tony interested in the outcomes of this experiment
+- We can use prompt engineering to see how we can improve plagiarism detection.
+- We can achieve the above without the use of ChatGPT plus.
+
+
+
